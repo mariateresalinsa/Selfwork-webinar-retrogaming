@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webinar Retrogaming - aulab</title>
+    <link rel="icon" href="data:,">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- icone di Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <!-- font Montserrat da Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- il mio CSS -->
+    <link href="./style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- colonna di sinistra: testi -->
+                <div class="col-12 col-md-6">
+                    <img src="./media/aulab-logo_y.png" alt="logo aulab" class="logo mb-5">
+                    <p class="text-uppercase mb-2">Webinar gratuito</p>
+                    <h1 class="fw-bold">Metti le mani al codice divertendoti</h1>
+                    <p>Scopri come si sviluppa un videogame anni 2000</p>
+
+                    <div class="d-flex align-items-center my-5">
+                        <i class="bi bi-calendar2-week icona-data me-3"></i>
+                        <div>
+                            <p class="data fw-bold m-0">25 Luglio 2023</p>
+                            <p class="m-0">ora 18.30</p>
+                        </div>
+                    </div>
+
+                    <a href="#iscriviti" class="btn btn-bordo-giallo">ISCRIVITI GRATUITAMENTE</a>
+                </div>
+
+                <!-- colonna di destra: cabinato -->
+                <div class="col-12 col-md-6 text-center mt-5 mt-md-0">
+                    <img src="./media/game-arcade.png" alt="cabinato arcade" class="cabinato img-fluid">
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- IMPARA LE BASI -->
+    <section class="sezione-viola py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-md-6 text-center mb-5 mb-md-0">
+                    <img src="./media/ico-gaming-def.png" alt="cabinato arcade al neon" class="icona-arcade img-fluid">
+                </div>
+                <div class="col-12 col-md-6">
+                    <h2>Impara le basi di HTML, CSS, Javascript e PHP in modo semplice e divertente</h2>
+                    <p>
+                        Se da un lato l'Ocse evidenzia per l'Italia un tasso di disoccupazione giovanile in aumento
+                        dal 28,7% pre-pandemia al 33,8% nel Gennaio del 2021, dall'altro l'Osservatorio delle
+                        Competenze Digitali stima che nel nostro paese c'è una richiesta di oltre 100.000
+                        professionisti nel settore tech. Le aziende sono alla continua <strong>ricerca di
+                        personale</strong> in ambito IT per accelerare il processo di trasformazione digitale, ma
+                        non ci sono abbastanza candidati formati per soddisfare la domanda. Vieni a scoprire come
+                        imparare a programmare con il nostro webinar online gratuito mettendo le mani sul codice e
+                        programmando insieme a noi un vero esempio di retrogaming, un videogioco anni 2000.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORM DI ISCRIZIONE -->
+    <section id="iscriviti" class="sezione-raggi">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-10 col-lg-8 col-xl-6">
+
+                    <div class="box-form px-4">
+                        <h2 class="fw-bold mb-5">Iscriviti gratuitamente <br>al webinar online</h2>
+
+                        <div class="d-flex align-items-start mb-4">
+                            <div class="cerchio-giallo d-flex justify-content-center align-items-center me-3">
+                                <i class="bi bi-calendar2-minus"></i>
+                            </div>
+                            <div>
+                                <p class="data m-0">25 Luglio 2023</p>
+                                <p class="m-0">ora 18.30</p>
+                            </div>
+                        </div>
+
+                        <form>
+                            <input type="text" placeholder="nome*" class="campo w-100 mb-4" required>
+                            <input type="text" placeholder="cognome*" class="campo w-100 mb-4" required>
+                            <input type="email" placeholder="e-mail*" class="campo w-100 mb-4" required>
+
+                            <div class="row mb-4">
+                                <div class="col-5">
+                                    <input type="text" placeholder="Italia" class="campo w-100">
+                                </div>
+                                <div class="col-7">
+                                    <input type="tel" placeholder="+39" class="campo w-100">
+                                </div>
+                            </div>
+
+                            <div class="d-flex align-items-start mb-4">
+                                <input type="checkbox" id="gdpr" class="mt-2 me-2" required>
+                                <label for="gdpr">Accetto termini e condizioni (GDPR) - <a href="#">Leggi qui*</a></label>
+                            </div>
+
+                            <button type="submit" class="btn-giallo w-100">ISCRIVITI GRATUITAMENTE</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHI E' AULAB -->
+    <section class="sezione-scura">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-12 col-md-6 text-center mb-5 mb-md-0">
+                    <img src="./media/logo-aulab-futur.png" alt="logo aulab in una città al neon" class="aulab-citta img-fluid">
+                </div>
+                <div class="col-12 col-md-6">
+                    <h2 class="text-giallo">Chi è aulab</h2>
+                    <p>
+                        Con i nostri corsi abbiamo aiutato più di <strong>10.000 studenti</strong> e studentesse a
+                        muovere i primi passi nel mondo digital &amp; tech. Nel 2016 abbiamo lanciato l'Hackademy,
+                        la prima scuola di Coding in Italia con un metodo strutturato e registrato che forma in
+                        breve tempo le figure professionali più richieste dal mercato del lavoro.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LO SPEAKER -->
+    <section class="sezione-speaker py-5">
+        <div class="container">
+            <div class="row align-items-center justify-content-around">
+                <div class="col-12 col-md-6 col-lg-4 mb-5 mb-md-0">
+                    <p class="mb-2">lo speaker</p>
+                    <h2 class="text-giallo">Marco Insabato</h2>
+                    <p>
+                        Dopo aver completato l'Hackademy è entrato a far parte del team education di aulab, prima
+                        come tutor e poi come docente. Insegna principalmente <strong>Front-end</strong> ma è
+                        appassionato di tutto ciò che riguarda la programmazione. Si è specializzato in Javascript
+                        insegnandolo e lavorando su numerosi progetti di sviluppo.
+                    </p>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4 text-center">
+                    <img src="./media/picture-marco-insabato-3.png" alt="foto di Marco Insabato" class="foto-speaker img-fluid">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-center">
+        <p class="m-0">
+            &copy; 2023 Aulab Tutti i diritti riservati &middot; P.IVA IT07647440721 &middot;
+            <a href="#">Privacy Policy</a> &middot; <a href="#">Codice etico</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>

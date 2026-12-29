@@ -1,0 +1,211 @@
+/* tutta la pagina: font Montserrat e testo bianco */
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.25rem;
+    color: white;
+    background-color: #1b1540;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+/* colore giallo di aulab, da usare sui titoli */
+.text-giallo {
+    color: #ebdc0e;
+}
+
+/* la data del webinar (nella hero e nel form) */
+.data {
+    font-size: 2.2rem;
+}
+
+/* ---------- HERO ---------- */
+/* lo sfondo copre tutta la sezione e parte dall'alto:
+   così, su schermi larghi (1920px), la griglia viola in fondo resta nascosta */
+.hero {
+    background-image: url(./media/bg-1.jpg);
+    background-size: cover;
+    background-position: top;
+    padding: 60px 0;
+}
+
+.logo {
+    width: 155px;
+}
+
+h1 {
+    font-size: 3.6rem;
+}
+
+h2 {
+    font-size: 2.5rem;
+}
+
+.icona-data {
+    font-size: 3rem;
+    color: #ebdc0e;
+}
+
+.cabinato {
+    width: 590px;
+}
+
+/* bottone trasparente con bordo giallo */
+.btn-bordo-giallo {
+    font-size: 1.25rem;
+    color: #ebdc0e;
+    border: 1px solid #ebdc0e;
+    border-radius: 40px;
+    padding: 20px 30px;
+}
+
+.btn-bordo-giallo:hover {
+    background-color: #ebdc0e;
+    color: #1b1540;
+}
+
+/* ---------- SEZIONI ---------- */
+.sezione-viola {
+    background-color: #1b1540;
+}
+
+.icona-arcade {
+    width: 458px;
+}
+
+/* sfondo con i raggi blu e rosa: copre tutta la sezione */
+.sezione-raggi {
+    background-image: url(./media/bg-2.jpg);
+    background-size: cover;
+    background-position: center;
+    padding-top: 185px;
+}
+
+/* più spazio in alto, perché il box del form ci scende sopra */
+.sezione-scura {
+    background-color: #140925;
+    padding: 125px 0;
+}
+
+.aulab-citta {
+    width: 446px;
+}
+
+/* sfondo con le luci al neon rosa */
+.sezione-speaker {
+    background-image: url(./media/bg-3.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+/* la cornice gialla è già dentro l'immagine */
+.foto-speaker {
+    width: 338px;
+}
+
+/* ---------- FORM ---------- */
+/* margin-bottom negativo: il box scende di 65px sulla sezione dopo.
+   position: relative lo tiene davanti a quella sezione */
+.box-form {
+    background-color: #1b1540;
+    border-radius: 20px;
+    padding-top: 85px;
+    padding-bottom: 85px;
+    margin-bottom: -65px;
+    position: relative;
+}
+
+.cerchio-giallo {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    background-color: #ebdc0e;
+    color: white;
+    font-size: 4rem;
+}
+
+/* campi del form: solo la riga sotto */
+.campo {
+    background-color: transparent;
+    color: white;
+    border: none;
+    border-bottom: 1px solid #bb26c1;
+    padding: 8px 3px;
+}
+
+/* bottone giallo pieno */
+.btn-giallo {
+    background-color: #ebdc0e;
+    color: #1b1540;
+    border: none;
+    border-radius: 30px;
+    padding: 13px;
+}
+
+.btn-giallo:hover {
+    background-color: white;
+}
+
+/* ---------- TABLET ---------- */
+@media screen and (max-width: 991px) {
+    body {
+        font-size: 1rem;
+    }
+
+    h1 {
+        font-size: 2.6rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    .btn-bordo-giallo {
+        font-size: 1rem;
+        padding: 15px 30px;
+    }
+
+    .sezione-raggi {
+        padding-top: 100px;
+    }
+
+    .sezione-scura {
+        padding-bottom: 60px;
+    }
+}
+
+/* ---------- TELEFONO ---------- */
+@media screen and (max-width: 767px) {
+    h1 {
+        font-size: 2.3rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+
+    .data {
+        font-size: 1.6rem;
+    }
+
+    .sezione-raggi {
+        padding-top: 60px;
+    }
+
+    .box-form {
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+
+    .cerchio-giallo {
+        width: 80px;
+        height: 80px;
+        font-size: 2.5rem;
+    }
+
+    .foto-speaker {
+        width: 80%;
+    }
+}
